@@ -1,0 +1,8 @@
+GameProject {
+ ID "TeamHubBridgeValidation"
+ GUID "79EE00F8358C4BA2"
+ TITLE "Forge Bridge Validation"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+}
