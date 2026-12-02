@@ -1,1 +1,1 @@
-Native gateway concurrency acceptance 0
+Native gateway concurrency acceptance 1
