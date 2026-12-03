@@ -1,0 +1,1 @@
+Synthetic Forge general-file-sharing acceptance. No engine required.
