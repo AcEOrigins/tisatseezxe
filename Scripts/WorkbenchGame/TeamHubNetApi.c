@@ -118,4 +118,3 @@ class TeamHubNetApi : NetApiHandler
     }
 }
 #endif
-// Forge Workbench SVN acceptance: synthetic test branch only.
